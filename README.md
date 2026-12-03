@@ -2,7 +2,7 @@
 
 > A dictionary that gets out of your way.
 
-Type a word and get the answer — definitions, pronunciation, the words around it, where it came from, how it's said in another language, and how often it's been printed for the last fifty years. No sign-up, no API keys, no paywall, no ads.
+A dictionary in the browser: type a word and get the answer — definitions, pronunciation, the words around it, where it came from, how it's said in another language, and how often it's been printed for the last fifty years. No sign-up, no API keys, no paywall, no ads.
 
 Built with React 19, TypeScript and Tailwind 4 on Vite.
 
